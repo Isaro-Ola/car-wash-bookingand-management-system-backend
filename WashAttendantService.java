@@ -46,8 +46,6 @@ public class WashAttendantService {
         found.setFirstName(washAttendant.getFirstName());
         found.setLastName(washAttendant.getLastName());
         found.setPhone(washAttendant.getPhone());
-        found.setWashBay(washAttendant.getWashBay());
-        found.setServiceTypes(washAttendant.getServiceTypes());
         washAttendantRepository.save(found);
         return "Wash attendant updated successfully";
     }
